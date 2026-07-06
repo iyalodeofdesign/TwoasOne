@@ -1,0 +1,6 @@
+{
+  "name": "Two as One",
+  "description": "High-End Artisanal Engagement Rings Boutique website featuring minimalist luxury design, editorial layout, interactive ring hover-switch previews, and bespoke consultations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
